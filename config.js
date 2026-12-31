@@ -1,11 +1,11 @@
 window.RAED = {
   release: {
-    version: "7.0.0",
-    url: "https://github.com/hazzemalii2011-crypto/raed/releases/download/v7.0.0/Raed_Shop_V7.apk",
-    size: "51.9 MB",
+    version: "6.0.0",
+    url: "https://github.com/hazzemalii2011-crypto/raed/releases/download/v6.0.0/Raed_Shop_V6.apk",
+    size: "51.7 MB",
     date: "2026-12-31",
-    sha256: "2031343c61aeb5bb91e3b8a420d3d7735207a34b05e9f2304a67491dd256f3a4"
+    sha256: "b95148974b404fad89385c3212086bc2ea93c08ebefb72536c7e8ccfc97864af"
   },
-  older: [{version:'6.0.0',url:'https://github.com/hazzemalii2011-crypto/raed/releases/download/v6.0.0/Raed_Shop_V6.apk',date:'2026-12-31'},],
+  older: [],
   contact: ""
 };
