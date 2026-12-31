@@ -1,0 +1,29 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مكتبة الرائد | تحميل تطبيق طلبات الجملة</title><link rel="canonical" href="https://hazzemalii2011-crypto.github.io/raed/"><meta name="description" content="تصفّح منتجات الرائد واطلب لمكتبتك من هاتفك."><meta property="og:title" content="الرائد | تطبيق طلبات الجملة للمكتبات"><meta property="og:description" content="تصفّح منتجات الرائد واطلب لمكتبتك من هاتفك."><meta property="og:type" content="website"><meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/logo.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="assets/logo.svg" width="40" height="40" alt="">الرائد RAED</a><nav aria-label="القائمة الرئيسية"><a href="index.html#experience">التجربة</a><a href="index.html#download">التحميل</a><a href="index.html#faq">الأسئلة</a><a href="support.html">الدعم</a></nav></div></header><main><section class="hero"><div class="wrap split"><div><h1><small style="display:block;font-size:.35em">مكتبة الرائد</small>بضاعة مكتبتك<br>تبدأ من هنا</h1><p>تصفّح منتجات الرائد بالصور، اختر الكميات، وأرسل طلبك من هاتفك. تطبيق مخصص للمكتبات.</p><br><a class="btn" href="#download">تحميل Raed Shop</a></div>
+<div class="stage"><div class="phone"><div class="screen" id="hero"><img src="assets/logo.svg" width="110" alt="شعار الرائد"><h3>الرائد</h3></div></div></div></div></section>
+<div class="strip"><div class="wrap"><ul><li>أقسام ومنتجات بالصور</li><li>سلة بإجمالي واضح</li><li>متابعة حالة الطلب</li><li>عروض المكتبة</li></ul></div></div>
+<section id="experience"><div class="wrap rows"><h2>من الرف إلى الطلب</h2>
+<div><h3>تصفّح</h3><p>المنتجات مرتبة في أقسام، ولكل منتج صورته وسعره.</p></div>
+<div><h3>اطلب</h3><p>أضف ما تحتاجه إلى السلة، راجع الإجمالي، واكتب ملاحظتك ثم أرسل.</p></div>
+<div><h3>تابع</h3><p>اعرف هل طلبك جديد أو مؤكد أو خرج للتوصيل أو تم تسليمه.</p></div></div></section>
+<section id="shots" hidden><div class="wrap"><h2>من داخل التطبيق</h2><div class="list" tabindex="0" aria-label="لقطات التطبيق"></div></div></section>
+<section id="download"><div class="wrap split"><div><h2>حمّل التطبيق</h2><p id="state" role="status">لم يُنشر إصدار للتحميل بعد.</p><br><a class="btn" id="dl" role="link" aria-disabled="true">التحميل غير متاح بعد</a><dl id="meta"></dl><div id="qr"></div><div id="older"></div></div>
+<div><h3>خطوات التثبيت على أندرويد</h3><ol><li>اضغط زر التحميل وانتظر اكتمال الملف.</li><li>افتح الملف من الإشعارات أو من مجلد التنزيلات.</li><li>إذا طلب الهاتف الإذن، اسمح للمتصفح بتثبيت هذا التطبيق.</li><li>اضغط «تثبيت»، ثم سجّل باسم مكتبتك ورقم هاتفها.</li><li>بعد التثبيت يمكنك إلغاء الإذن من الإعدادات.</li></ol></div></div></section>
+<section id="faq"><div class="wrap"><h2>أسئلة شائعة</h2>
+<details><summary>لمن هذا التطبيق؟</summary><p>للمكتبات التي تشتري من الرائد، وليس للبيع للأفراد.</p></details>
+<details><summary>هل يعمل على آيفون؟</summary><p>المتاح هو ملف APK لأندرويد فقط.</p></details>
+<details><summary>هل يحتاج إلى إنترنت؟</summary><p>نعم، لعرض المنتجات وإرسال الطلبات ومتابعتها.</p></details>
+<details><summary>كيف أتأكد أن الملف أصلي؟</summary><p>قارن بصمة SHA-256 للملف الذي نزّلته بالبصمة المنشورة بجوار زر التحميل.</p></details></div></section>
+<section><div class="wrap"><h2>محتاج مساعدة؟</h2><a class="btn" href="support.html">الدعم والتواصل</a></div></section></main><footer><div class="wrap"><h3>الرائد</h3><p>تطبيق الطلب بالجملة للمكتبات المتعاملة مع مكتبة الرائد.</p><p><a href="privacy.html">سياسة الخصوصية</a> و<a href="support.html">الدعم والتواصل</a></p></div></footer><script src="config.js"></script><script>
+const R=window.RAED,$=id=>document.getElementById(id);
+for(let i=1;i<=6;i++){const im=new Image();im.onload=()=>{im.alt='لقطة من تطبيق Raed Shop رقم '+i;$('shots').hidden=false;document.querySelector('#shots .list').append(im);
+if(i===1){const c=im.cloneNode();c.className='shot';$('hero').replaceChildren(c)}};im.src=`assets/shots/${i}.png`}
+const r=R.release;
+if(r&&r.url){const a=$('dl');a.href=r.url;a.removeAttribute('aria-disabled');a.removeAttribute('role');a.textContent='تحميل APK';$('state').textContent='الإصدار المستقر جاهز.';
+a.onclick=()=>{a.textContent='جارٍ بدء التحميل…';setTimeout(()=>a.textContent='تحميل APK',3000)};
+for(const[k,v]of[['الإصدار',r.version],['الحجم',r.size],['التاريخ',r.date],['SHA-256',r.sha256]]){const t=document.createElement('dt'),d=document.createElement('dd');t.textContent=k;d.textContent=v;$('meta').append(t,d)}
+const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';s.onload=()=>{$('qr').style.cssText='background:#fff;padding:12px;width:fit-content;margin-top:1.5rem';new QRCode($('qr'),{text:new URL(r.url,location).href,width:140,height:140})};document.body.append(s)}
+if(R.older.length){$('older').innerHTML='<h3>الإصدارات السابقة</h3>';R.older.forEach(o=>{const a=document.createElement('a');a.href=o.url;a.textContent=`الإصدار ${o.version} (${o.date})`;$('older').append(a,document.createElement('br'))})}
+</script></body></html>
